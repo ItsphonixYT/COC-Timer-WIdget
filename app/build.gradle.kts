@@ -26,11 +26,11 @@ android {
 
     defaultConfig {
         // CI passes -PdevBuild=true for every build that is not on main. That build installs next to the real app
-        // (package ...clashtrackers.dev, labelled "Clash Trackers Dev"), with its own data, widgets and permissions,
+        // (package ...clashtrackers.dev, labelled "Village Timer Dev"), with its own data, widgets and permissions,
         // so a test build never touches the released app. Releases (main) keep the plain package name.
         val devBuild = findProperty("devBuild") == "true"
-        applicationId = "com.killersparrow1.clashtrackers" + if (devBuild) ".dev" else ""
-        manifestPlaceholders["appLabel"] = if (devBuild) "Clash Trackers Dev" else "@string/app_name"
+        applicationId = "com.animesh.villagetimer" + if (devBuild) ".dev" else ""
+        manifestPlaceholders["appLabel"] = if (devBuild) "Village Timer Dev" else "@string/app_name"
         // The launcher shortcuts name their target package from this (res/xml/shortcuts.xml).
         resValue("string", "app_package", applicationId!!)
         // Secret for the 11-tap developer code (a TOTP secret, base32). It comes from the DEV_TOTP_SECRET environment variable

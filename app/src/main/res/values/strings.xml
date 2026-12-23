@@ -1,5 +1,5 @@
 <resources>
-    <string name="app_name">Clash Trackers</string>
+    <string name="app_name">COC Timer Widget</string>
     <string name="widget_name">Upgrade timers</string>
     <string name="widget_description">Builder, lab and pet house timers from the village data export</string>
     <string name="action_cancel">Cancel</string>
@@ -194,7 +194,7 @@
     <string name="upgrades_filtered">%1$s upgrades</string>
     <string name="value_unit">%1$d %2$s</string>
     <string name="village_upgrades">Village upgrades</string>
-    <string name="welcome_chief">Clash Trackers</string>
+    <string name="welcome_chief">Village Timer</string>
     <string name="welcome_privacy">No account or internet connection needed. Village data stays on this phone.</string>
     <string name="welcome_step1">1. Open Clash of Clans.</string>
     <string name="welcome_step2">2. Go to Settings > Data Export > Copy.</string>
@@ -545,7 +545,7 @@
     <string name="companion_paste">Paste JSON</string>
     <string name="companion_channel">Clash Companion</string>
     <string name="companion_channel_desc">Shown only while Clash of Clans is open</string>
-    <string name="companion_notif_title">Clash Trackers</string>
+    <string name="companion_notif_title">Village Timer</string>
     <string name="companion_notif_text">Copy your village JSON, then tap Paste JSON</string>
     <string name="companion_service_label">Clash Companion</string>
     <string name="companion_service_desc">Detects when Clash of Clans is in front so Clash Trackers can show a Paste JSON button. It only sees which app is open, never what is on screen.</string>
@@ -888,4 +888,6 @@
     <string name="glass_place_done">Done</string>
     <string name="glass_live_note">A live wallpaper cannot be read, so the glass is tinted from its colours instead.</string>
     <string name="glass_no_wallpaper">The wallpaper could not be read.</string>
+    <string name="unofficial_disclaimer">Village Timer is an unofficial fan-made app. It is not affiliated with, endorsed, sponsored, or specifically approved by Supercell, and Supercell is not responsible for it. For more information see Supercell\'s Fan Content Policy: www.supercell.com/fan-content-policy.</string>
+    <string name="fork_credit">Based on the open-source Clash Trackers project by Killersparrow1, used under the MIT License. Game data credit: ClashKing (clashk.ing).</string>
 </resources>

@@ -77,3 +77,13 @@ its length follows the scroll speed. It is a separate implementation.
 The README buttons in docs/ show the Shizuku app icon (Rikka, Apache License 2.0)
 and the Obtainium logo (ImranR98, GPL-3.0). Both belong to their projects and are
 used only as links to them. They are not covered by the MIT License.
+
+
+VILLAGE TIMER FORK (2026-12-23)
+
+Village Timer is a rebranded fork of Clash Trackers by Killersparrow1,
+used under the MIT License (see LICENSE; original copyright notice retained).
+Fork changes: app name, applicationId (com.animesh.villagetimer), launcher
+background colour, expanded Hindi strings, and unofficial-fan disclaimer
+strings. No paid features or in-app purchases; any future monetisation will
+be advertising only, per Supercell's Fan Content Policy.

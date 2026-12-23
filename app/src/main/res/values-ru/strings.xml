@@ -5,7 +5,7 @@
   Keep every %1$s / %1$d placeholder exactly as in values/strings.xml (you may reorder them).
 -->
 <resources>
-    <string name="app_name">Clash Trackers</string>
+    <string name="app_name">COC Timer Widget</string>
     <string name="widget_name">Таймеры улучшений</string>
     <string name="widget_description">Таймеры строителей, лаборатории и питомцев из экспорта данных деревни</string>
     <string name="action_cancel">Отмена</string>
